@@ -14,25 +14,19 @@ public class Calculadora {
         int n2 = teclado.nextInt();
         
         suma (n1, n2);
-<<<<<<< HEAD
         resta(n1,n2);
-=======
->>>>>>> feature-multiplicar
+        multiplicacion(n1,n2);
     }
     static int suma(int a, int b){
         int resultado = a + b;
         return resultado;
     }
-<<<<<<< HEAD
     static int resta (int a, int b){
-        int resultado = a + b;
+        int resultado = a - b;
         return resultado;
     }
-
-=======
-    static int multiplicar(int a, int b){
+    static int multiplicacion (int a, int b){
         int resultado = a * b;
         return resultado;
     }
->>>>>>> feature-multiplicar
 }
