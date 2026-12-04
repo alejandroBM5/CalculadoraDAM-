@@ -16,6 +16,8 @@ public class Calculadora {
         suma (n1, n2);
         resta(n1,n2);
         multiplicacion(n1,n2);
+
+        System.out.println("Bienvenido a la calculadora");
     }
     static int suma(int a, int b){
         int resultado = a + b;
