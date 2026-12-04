@@ -17,7 +17,11 @@ public class Calculadora {
         resta(n1,n2);
         multiplicacion(n1,n2);
 
+<<<<<<< HEAD
         System.out.println("Calculadora de Alejandro");
+=======
+        System.out.println("Bienvenido a la calculadora");
+>>>>>>> cambio-mensaje
     }
     static int suma(int a, int b){
         int resultado = a + b;
